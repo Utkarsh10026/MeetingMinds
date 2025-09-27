@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+openai-whisper
+transformers
+torch
+nltk
+
+
+# .\venv\Scripts\activate
+# uvicorn app.main:app --reload

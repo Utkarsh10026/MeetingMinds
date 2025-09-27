@@ -1,0 +1,46 @@
+CEO: Let's kick off. This quarter had mixed results — strong growth in India, flat in Europe. Let’s start with Sales.
+
+VP Sales: We exceeded targets in APAC by 15%, but missed North America by 10%. Major churn from three enterprise accounts.
+
+COO: What’s the reason?
+
+VP Sales: Mostly due to lack of localized support and long response times. We’re working on a customer success program with regional teams.
+
+CTO: Our infra is now multi-region. If we sync support to infra regions, we reduce latency and cost.
+
+CEO: Good idea. Let’s pilot that with EMEA region.
+
+VP Product: On product, we launched 2 of 3 planned features. Auto-sync API was delayed due to testing failures.
+
+CEO: What’s ETA?
+
+VP Product: We need 2 weeks to retest and ship it safely.
+
+CFO: Financials — we’re 8% under budget, largely due to underspending on marketing.
+
+CMO: We paused two campaigns due to poor CPC. Planning to reallocate funds to influencer channels in Q3.
+
+CEO: Any deadlines?
+
+CMO: Influencer rollout begins July 20th.
+
+CHRO: Org updates — we onboarded 14 new engineers, but lost two senior leads.
+
+CEO: Conduct exit interviews and share learnings by next Tuesday.
+
+CHRO: Will do.
+
+CTO: We also need to migrate our data warehouse to Snowflake. Scheduled for August.
+
+CEO: Coordinate with analytics + infra.
+
+VP Sales: We’ll need updated dashboards after the switch.
+
+CEO: Let’s summarize:
+- Support region pilot → EMEA (Owner: VP Sales) → Deadline: July 30
+- API retest → Product team → 2 weeks
+- Exit interview summary → CHRO → next Tuesday
+- Influencer campaign → starts July 20
+- Snowflake migration → August
+
+Next QBR: September 1. Meeting adjourned.
